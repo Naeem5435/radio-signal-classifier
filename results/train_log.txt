@@ -1,23 +1,23 @@
-data: train 76800, val 12800, test 25600 examples, 23s
-baseline trained in 16s, test acc 0.560
-epoch  1  loss 1.428  val acc 0.618  88s
-epoch  2  loss 0.801  val acc 0.666  82s
-epoch  3  loss 0.686  val acc 0.698  105s
-epoch  4  loss 0.625  val acc 0.716  99s
-epoch  5  loss 0.599  val acc 0.721  102s
-epoch  6  loss 0.590  val acc 0.731  120s
-epoch  7  loss 0.575  val acc 0.718  108s
-epoch  8  loss 0.563  val acc 0.738  109s
-epoch  9  loss 0.552  val acc 0.730  109s
-epoch 10  loss 0.546  val acc 0.721  121s
-epoch 11  loss 0.533  val acc 0.736  107s
-epoch 12  loss 0.522  val acc 0.745  110s
-epoch 13  loss 0.512  val acc 0.753  87s
-epoch 14  loss 0.496  val acc 0.752  76s
-epoch 15  loss 0.479  val acc 0.756  84s
-epoch 16  loss 0.460  val acc 0.759  77s
-epoch 17  loss 0.444  val acc 0.759  96s
-epoch 18  loss 0.429  val acc 0.759  88s
-epoch 19  loss 0.418  val acc 0.761  78s
-epoch 20  loss 0.413  val acc 0.761  72s
-cnn trained in 32.1 min, test acc 0.758
+data: train 76800, val 12800, test 25600 examples, 34s
+baseline trained in 18s, test acc 0.560
+epoch  1  loss 1.333  val acc 0.639  99s
+epoch  2  loss 0.787  val acc 0.696  96s
+epoch  3  loss 0.672  val acc 0.702  95s
+epoch  4  loss 0.621  val acc 0.732  93s
+epoch  5  loss 0.603  val acc 0.738  93s
+epoch  6  loss 0.589  val acc 0.733  92s
+epoch  7  loss 0.574  val acc 0.740  93s
+epoch  8  loss 0.560  val acc 0.736  89s
+epoch  9  loss 0.547  val acc 0.741  88s
+epoch 10  loss 0.535  val acc 0.761  83s
+epoch 11  loss 0.516  val acc 0.752  83s
+epoch 12  loss 0.499  val acc 0.759  80s
+epoch 13  loss 0.477  val acc 0.772  85s
+epoch 14  loss 0.457  val acc 0.770  88s
+epoch 15  loss 0.432  val acc 0.777  79s
+epoch 16  loss 0.411  val acc 0.777  81s
+epoch 17  loss 0.389  val acc 0.775  82s
+epoch 18  loss 0.373  val acc 0.776  91s
+epoch 19  loss 0.360  val acc 0.776  102s
+epoch 20  loss 0.354  val acc 0.775  81s
+cnn trained in 29.7 min, test acc 0.773

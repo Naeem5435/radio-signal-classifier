@@ -60,3 +60,9 @@ def test_same_seed_same_data():
     a = S.make_dataset(1, [5], seed=7)[0]
     b = S.make_dataset(1, [5], seed=7)[0]
     assert np.array_equal(a, b)
+
+
+@pytest.mark.parametrize("snr", [-10, 0, 20])
+def test_examples_have_unit_power_at_any_snr(snr):
+    x = S.example("16QAM", snr, np.random.default_rng(4))
+    assert np.mean(x[0] ** 2 + x[1] ** 2) == pytest.approx(1.0, abs=1e-5)

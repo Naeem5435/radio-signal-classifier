@@ -3,7 +3,7 @@
 Every example is a window of complex baseband samples from one modulation, with a
 random phase, a small carrier frequency offset, a random timing offset and white
 Gaussian noise at a chosen SNR. SNR here is signal power over noise power measured
-across the whole sampled bandwidth, after the signal is scaled to unit power.
+across the whole sampled bandwidth. Each finished example is scaled to unit power.
 """
 from __future__ import annotations
 
@@ -103,8 +103,12 @@ def add_awgn(x: np.ndarray, snr_db: float, rng: np.random.Generator) -> np.ndarr
 
 
 def example(name: str, snr_db: float, rng: np.random.Generator) -> np.ndarray:
-    """One training example as a float32 array of shape (2, LENGTH): rows are I and Q."""
+    """One training example as a float32 array of shape (2, LENGTH): rows are I and Q.
+
+    The noisy window is scaled to unit power, the same way predict.py scales a real
+    capture, so the model cannot use the absolute signal level as a clue."""
     x = add_awgn(impair(clean_signal(name, rng), rng), snr_db, rng)
+    x = x / np.sqrt(np.mean(np.abs(x) ** 2))
     return np.stack([x.real, x.imag]).astype(np.float32)
 
 
